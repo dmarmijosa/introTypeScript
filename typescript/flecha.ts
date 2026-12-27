@@ -1,29 +1,26 @@
-const miFuncion = function (a:string) {
-    return a;
-    
+(() => {
+    const miFuncion = function (texto: string) {
+        return texto;
+    };
 
-}
+    const miFuncionF = (texto: string) => texto.toUpperCase();
+    const sumarN = function (primerNumero: number, segundoNumero: number) {
+        return primerNumero + segundoNumero;
+    };
+    const sumarN2 = (primerNumero: number, segundoNumero: number) =>
+        primerNumero + segundoNumero;
 
-const miFuncionF = (a:string)=>{
-    return a.toUpperCase();
+    console.log(miFuncion('normal'));
+    console.log(miFuncionF('normal'));
+    console.log(sumarN(2, 6));
+    console.log(sumarN2(2, 6));
 
-}
-const sumarN=function(a:number,b:number){
-    return a+b;
-}
-const sumarN2=(a:number,b:number)=> a+b;
-
-/* console.log(miFuncion('normal'));
-console.log(miFuncionF('normal'));
-console.log(sumarN2(2,6)); */
-const hulk={
-    nombre: 'hulk',
-    smash(){
-        setTimeout(function(){
-
-        },1000);
-        
-        console.log(`${this.nombre} smash!!`);
-    }
-}
-hulk.smash();
+    const hulk = {
+        nombre: 'hulk',
+        smash() {
+            // La función flecha conserva el this del método.
+            setTimeout(() => console.log(`${this.nombre} smash!!`), 1000);
+        }
+    };
+    hulk.smash();
+})();

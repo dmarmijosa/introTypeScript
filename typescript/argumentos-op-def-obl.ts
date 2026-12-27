@@ -5,13 +5,13 @@ function activar(quien:string){
 
 }
 //parametros opcional
-function activar2(quien:string, objeto: string ="Batoiseñal"){
+function activar2(quien:string, objeto: string ="Batiseñal"){
     console.log(`${quien} activo ${objeto}`);
 }
 //parametros por defecto y opcion
 function activar3(  quien:string, 
                     momento?: string,
-                    objeto: string ="Batoiseñal"){
+                    objeto: string ="Batiseñal"){
     if(momento){
         console.log(`${quien} activo la ${objeto} ${momento}`);
     }else{
@@ -20,7 +20,7 @@ function activar3(  quien:string,
 
 }
 
-activar3("Danny","batiseñal","tarde");
+activar3("Danny", "por la tarde");
 
 })();
 
