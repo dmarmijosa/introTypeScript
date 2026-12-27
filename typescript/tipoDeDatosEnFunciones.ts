@@ -1,24 +1,13 @@
-(()=>{
+(() => {
+    const sumar = (primerNumero: number, segundoNumero: number): number =>
+        primerNumero + segundoNumero;
 
-    const sumar=(a:number,b:number):number=>a+b;
+    const obtenerSaludo = (): string => 'Hola Danny';
 
-    const nomnre=():string=>'Hola Danny';
+    const obtenerMensaje = (): Promise<string> =>
+        Promise.resolve('Then es para ejecutar cuando todo está bien');
 
-
-    const obtenerSalario=():Promise<String>=>{
-        return new Promise ((res,rej)=>{
-            res('Then es para ejecutar cuando todo esta bien');
-;
-        });
-        
-    }
-    obtenerSalario()
-                    .then(a=>console.log(a.toLowerCase()));
-
-
-
-
-    
+    console.log(sumar(2, 6));
+    console.log(obtenerSaludo());
+    obtenerMensaje().then(mensaje => console.log(mensaje.toLowerCase()));
 })();
-
-

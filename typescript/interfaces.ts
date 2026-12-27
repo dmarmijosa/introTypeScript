@@ -1,5 +1,5 @@
 (()=>{
-    //l;as interfaces permiten saber el tipo 
+    // Las interfaces permiten saber el tipo
     //de datos que deberan ir obliatoriamente
     interface Xmen{
         nombre: string,
@@ -10,7 +10,7 @@
         console.log(`Enviando a ${xmen.nombre} a la mision`);
     }
     const enviarCuartel=(xmen:Xmen)=>{
-        console.log(`Enviando a ${xmen.nombre} a la mision`);
+        console.log(`Enviando a ${xmen.nombre} al cuartel`);
     }
 
     const wolverine: Xmen = {

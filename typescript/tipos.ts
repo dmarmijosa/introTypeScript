@@ -1,19 +1,20 @@
 (function(){
    
-    let nombre:String = 'Danny';
-    let edad: Number=28;
-    let soltero:Boolean = false;
+    let nombre:string = 'Danny';
+    let edad: number=28;
+    let soltero:boolean = false;
 
     let mensaje:string= 'Hola';
     let numero: number = 123;
     let booleano: boolean=true;
     let hoy: Date= new Date();
 
-    let cualquierCosa;
+    let cualquierCosa: string | number | boolean | Date;
     cualquierCosa=mensaje;
     cualquierCosa=numero;
     cualquierCosa=booleano;
-    cualquierCosa:hoy;
+    cualquierCosa = hoy;
+    console.log(cualquierCosa instanceof Date);
 
     let persona={
         nombre:'Danny',

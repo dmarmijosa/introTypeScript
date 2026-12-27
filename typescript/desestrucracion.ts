@@ -5,14 +5,14 @@
         poder: 'Inteligencia'
     }
     
-    const extraer =({nombre,clave}:any)=>{
+    const extraer =({nombre,clave}: { nombre: string; clave: string })=>{
         //const {nombre,clave} = avenger;
         console.log(nombre);
         console.log(clave);
 
 
     }
-    //extraer(avenger);
+    extraer(avenger);
 
     const avengers:string[]=['Thor','ironMan','Spiderman'];
     // para destructuracion de objetos se utiliza llaves
